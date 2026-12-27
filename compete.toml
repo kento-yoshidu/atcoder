@@ -45,6 +45,7 @@ edition = "2021"
 #'''
 dependencies = '''
 proconio = { version = "=0.5.0", features = ["derive"] }
+library = { path = "../../library" }
 '''
 dev-dependencies = '''
 #atcoder-202004-lock = { git = "https://github.com/qryxip/atcoder-202004-lock" }
