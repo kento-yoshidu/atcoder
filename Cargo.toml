@@ -1,0 +1,3 @@
+[workspace]
+members = ["contests/*"]
+resolver = "2"
