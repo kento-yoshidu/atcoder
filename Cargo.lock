@@ -3,9 +3,18 @@
 version = 4
 
 [[package]]
+name = "abc289"
+version = "0.1.0"
+dependencies = [
+ "library",
+ "proconio",
+]
+
+[[package]]
 name = "abc489"
 version = "0.1.0"
 dependencies = [
+ "library",
  "proconio",
 ]
 
@@ -13,8 +22,13 @@ dependencies = [
 name = "abc490"
 version = "0.1.0"
 dependencies = [
+ "library",
  "proconio",
 ]
+
+[[package]]
+name = "library"
+version = "0.1.0"
 
 [[package]]
 name = "proc-macro2"
